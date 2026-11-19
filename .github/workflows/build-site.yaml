@@ -17,7 +17,8 @@ permissions:
 
 jobs:
   build-site:
-    runs-on: ubuntu-latest
+    # Keep native Ruby dependencies on a compatible compiler toolchain.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Debug dump
