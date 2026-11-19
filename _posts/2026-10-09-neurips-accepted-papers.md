@@ -5,7 +5,7 @@ tags: 新闻
 last_modified_at: ""
 ---
 
-近日，人工智能领域顶级会议 NeurIPS 2026（Conference on Neural Information Processing Systems）公布录用结果，<!-- excerpt start -->Hopcroft 计算科学研究中心共有五篇论文被接收。这些工作沿着“表示学习 → 后训练对齐 → 具身感知”的脉络展开，涵盖视觉-语言预训练、CLIP 后训练、大语言模型零阶强化学习、扩散模型强化学习对齐，以及具身智能中的 3D 可供性感知。<!-- excerpt end -->下面带大家快速了解这些工作。
+近日，人工智能领域顶级会议 NeurIPS 2026（Conference on Neural Information Processing Systems）公布录用结果，<!-- excerpt start -->华中科技大学霍普克罗夫特计算科学研究中心共有五篇论文被接收。这些工作沿着“表示学习 → 后训练对齐 → 具身感知”的脉络展开，涵盖视觉-语言预训练、CLIP 后训练、大语言模型零阶强化学习、扩散模型强化学习对齐，以及具身智能中的 3D 可供性感知。<!-- excerpt end -->下面带大家快速了解这些工作。
 
 ## 01｜ITO：训练时融合、推理零开销的图文预训练新框架
 

@@ -1,12 +1,12 @@
 ---
 title: 中心招生
-description: 了解 Hopcroft 计算科学研究中心各导师研究方向、招生要求、联系方式与申请方式。
+description: 了解华中科技大学霍普克罗夫特计算科学研究中心各导师研究方向、招生要求、联系方式与申请方式。
 nav:
   order: 4
   tooltip: 招生与申请
 ---
 
-# {% include icon.html icon="fa-solid fa-user-graduate" %}华中科技大学Hopcroft计算科学研究中心学生招生信息
+# {% include icon.html icon="fa-solid fa-user-graduate" %}华中科技大学霍普克罗夫特计算科学研究中心学生招生信息
 
 {% include alert.html type="info" content="中心长期面向博士后、博士生、硕士生及本科实习生开放名额。欢迎热爱科研、具备良好数理与编程基础的同学加入我们！" %}
 
@@ -20,7 +20,7 @@ nav:
 
 ## 中心简介
 
-华中科技大学霍普克罗夫特计算科学研究中心（Hopcroft Center on Computer Science, HCCS）于2023年2月正式启动，由图灵奖得主、美国科学院/工程院和艺术与科学院院士、中国科学院外籍院士、华中科技大学名誉教授John Hopcroft担任中心主任，何琨教授担任中心执行主任。
+华中科技大学霍普克罗夫特计算科学研究中心（Hopcroft Center on Computing Science，HCCS）于2023年2月正式启动，由图灵奖得主、美国科学院/工程院和艺术与科学院院士、中国科学院外籍院士、华中科技大学名誉教授John Hopcroft担任中心主任，何琨教授担任中心执行主任。
 
 中心致力于基础研究与教育两个层面。在研究方面，基于前期与John Hopcroft教授的紧密合作基础，立足于国家"双一流"建设精神，致力于解决计算科学领域中的基础性难题，取得有影响力的原创性理论和应用成果。在教育方面，中心专注于提升计算机学科相关本科生与研究生课程和学生培养质量，培养具有坚实理论基础与实践能力的计算机青年人才。
 

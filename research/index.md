@@ -1,6 +1,6 @@
 ---
 title: 研究成果
-description: 浏览 Hopcroft 计算科学研究中心的代表性研究成果、学术论文与开源代码。
+description: 浏览华中科技大学霍普克罗夫特计算科学研究中心的代表性研究成果、学术论文与开源代码。
 nav:
   order: 3
   tooltip: 研究成果

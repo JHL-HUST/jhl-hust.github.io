@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}联系我们
 
-<div align="center">华中科技大学John Hopcroft计算科学研究中心诚挚欢迎社会各界与我们交流合作。</div>
+<div align="center">华中科技大学霍普克罗夫特计算科学研究中心诚挚欢迎社会各界与我们交流合作。</div>
 
 ## 联系方式
 

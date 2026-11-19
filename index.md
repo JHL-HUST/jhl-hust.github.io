@@ -3,9 +3,9 @@ title: 首页
 description: 华中科技大学霍普克罗夫特计算科学研究中心，由 John Hopcroft 教授领衔，开展人工智能与理论计算机科学研究、学术交流及人才培养。
 ---
 
-# 华中科技大学John Hopcroft计算中心
+# 华中科技大学霍普克罗夫特计算科学研究中心
 
-华中科技大学霍普克罗夫特计算科学研究中心（Hopcroft Center on Computer Science，HCCS）依托计算机科学与技术学院建设，由图灵奖得主 John Hopcroft 教授担任主任，何琨教授担任执行主任。中心致力于人工智能与理论计算机科学的基础研究和人才培养，研究方向涵盖可信人工智能、智能优化与决策、机器学习、计算机视觉、自然语言处理及 AI4Science。
+华中科技大学霍普克罗夫特计算科学研究中心（Hopcroft Center on Computing Science，HCCS）依托计算机科学与技术学院建设，由图灵奖得主 John Hopcroft 教授担任主任，何琨教授担任执行主任。中心致力于人工智能与理论计算机科学的基础研究和人才培养，研究方向涵盖可信人工智能、智能优化与决策、机器学习、计算机视觉、自然语言处理及 AI4Science。
 
 {% include section.html %}
 
