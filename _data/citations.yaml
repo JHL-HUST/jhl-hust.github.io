@@ -12,6 +12,19 @@
   orcid: 0000-0001-7627-4604
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1109/TBDATA.2026.3728728
+  title: 'TopCon: A Hyperbolic Theme-Aware GNN for Hierarchical and Semantic Representation
+    in Knowledge Graphs'
+  authors:
+  - Jianping Zhu
+  - Jinsong Chen
+  - Kun He
+  publisher: IEEE Transactions on Big Data
+  date: '2026-12-01'
+  link: https://doi.org/hcsksr
+  orcid: 0000-0001-7627-4604
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1109/TBDATA.2026.3702390
   title: Global-Local Contrastive Graph Transformer for Node Classification
   authors:
@@ -121,6 +134,19 @@
   orcid: 0000-0001-7627-4604
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1109/TMM.2026.3730966
+  title: 'Bridging Image-Text Modalities: CMA-CLIP for Few-Shot Adaptation With Cross-Modal
+    Attention'
+  authors:
+  - Weihao Jiang
+  - Haoyang Cui
+  - Kun He
+  publisher: IEEE Transactions on Multimedia
+  date: '2026-01-01'
+  link: https://doi.org/hcskss
+  orcid: 0000-0001-7627-4604
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1109/TETCI.2026.3683659
   title: Feedback-Based Modal Mutual Search for Enhanced Adversarial Attacks on Vision-Language
     Pre-Training Models
@@ -147,6 +173,20 @@
   publisher: IEEE Transactions on Emerging Topics in Computational Intelligence
   date: '2026-01-01'
   link: https://doi.org/hb8cb6
+  orcid: 0000-0001-7627-4604
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1109/TCSS.2026.3747314
+  title: 'WVEphormer: A Flexible Graph Transformer With Multitype Weighted Virtual
+    Edges'
+  authors:
+  - Meng Wang
+  - Chenyang Li
+  - Jinsong Chen
+  - Kun He
+  publisher: IEEE Transactions on Computational Social Systems
+  date: '2026-01-01'
+  link: https://doi.org/hcrv29
   orcid: 0000-0001-7627-4604
   plugin: orcid.py
   file: orcid.yaml
