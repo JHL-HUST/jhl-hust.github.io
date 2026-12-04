@@ -127,7 +127,16 @@ class SiteChecks(unittest.TestCase):
 
     def test_homepage_links_to_newest_news(self):
         page = self.pages[ROOT / 'index.html']
-        self.assertIn(BASE + '/2026/10/09/neurips-accepted-papers.html', page.links)
+        publication_dates = {
+            BASE + '/' + path.relative_to(ROOT).as_posix(): schema['datePublished']
+            for path, article in self.pages.items()
+            for schema in article.schema
+            if schema.get('@type') == 'BlogPosting'
+        }
+        self.assertTrue(publication_dates)
+        homepage_dates = [publication_dates[url] for url in dict.fromkeys(page.links)
+                          if url in publication_dates]
+        self.assertEqual(homepage_dates, sorted(publication_dates.values(), reverse=True)[:3])
 
 
 if __name__ == '__main__':
