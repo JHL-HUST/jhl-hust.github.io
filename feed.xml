@@ -1,4 +1,535 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://jhl-hust.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jhl-hust.github.io/" rel="alternate" type="text/html" /><updated>2026-11-19T09:14:44+00:00</updated><id>https://jhl-hust.github.io/feed.xml</id><title type="html">华中科技大学霍普克罗夫特计算科学研究中心</title><subtitle>华中科技大学霍普克罗夫特计算科学研究中心官方网站</subtitle><entry><title type="html">HCCS 中心 5 篇论文入选 NeurIPS 2026！</title><link href="https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers.html" rel="alternate" type="text/html" title="HCCS 中心 5 篇论文入选 NeurIPS 2026！" /><published>2026-10-09T00:00:00+00:00</published><updated>2026-10-09T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers</id><content type="html" xml:base="https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers.html"><![CDATA[<p>近日，人工智能领域顶级会议 NeurIPS 2026（Conference on Neural Information Processing Systems）公布录用结果，<!-- excerpt start -->华中科技大学霍普克罗夫特计算科学研究中心共有五篇论文被接收。这些工作沿着“表示学习 → 后训练对齐 → 具身感知”的脉络展开，涵盖视觉-语言预训练、CLIP 后训练、大语言模型零阶强化学习、扩散模型强化学习对齐，以及具身智能中的 3D 可供性感知。<!-- excerpt end -->下面带大家快速了解这些工作。</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://jhl-hust.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jhl-hust.github.io/" rel="alternate" type="text/html" /><updated>2026-12-04T08:58:20+00:00</updated><id>https://jhl-hust.github.io/feed.xml</id><title type="html">华中科技大学霍普克罗夫特计算科学研究中心</title><subtitle>华中科技大学霍普克罗夫特计算科学研究中心官方网站</subtitle><entry><title type="html">霍普克罗夫特计算科学研究中心举办学术研讨会</title><link href="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html" rel="alternate" type="text/html" title="霍普克罗夫特计算科学研究中心举办学术研讨会" /><published>2026-11-22T00:00:00+00:00</published><updated>2026-11-22T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/11/22/faculty-research-seminar</id><content type="html" xml:base="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html"><![CDATA[<!-- excerpt start -->
+<p>2026年11月22日上午，华中科技大学霍普克罗夫特计算科学研究中心（HCCS）学术研讨会在计算机科学与技术学院1033会议室举行。会议由中心执行主任何琨教授主持，图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与参会师生围绕科学智能、大模型智能体、世界模拟、高效计算与可信人工智能等方向，交流讨论近期的研究进展与相关问题。<!-- excerpt end --></p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="计算机学院易辉书记致辞">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-01.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="计算机学院易辉书记致辞" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      计算机学院易辉书记致辞
+
+    </figcaption>
+  
+</figure>
+
+<p>开幕环节，计算机学院易辉书记致辞、中心主任Hopcroft教授致辞。研讨会上，由七位中心的青年教师对其研究方向和进展进行了报告。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Hopcroft教授致辞">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-02.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="Hopcroft教授致辞" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Hopcroft教授致辞
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="参会师生合影">参会师生合影</h2>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="参会师生在研讨会会场合影">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-03.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="参会师生在研讨会会场合影" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      参会师生在研讨会会场合影
+
+    </figcaption>
+  
+</figure>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="参会师生在计算机科学与技术学院大厅合影">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-04.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="参会师生在计算机科学与技术学院大厅合影" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      参会师生在计算机科学与技术学院大厅合影
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="交流研究进展-探讨前沿问题">交流研究进展 探讨前沿问题</h2>
+
+<p>蒙在桥教授以《面向科学发现的大模型与智能体研究与应用》为题，介绍领域知识融入大模型与多智能体协作的研究进展。报告结合医学术语对齐、药物与靶标相互作用预测、生物医学推理等任务，讨论记忆与协作机制如何支持研究构思、实验执行和论文撰写等科研环节。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="蒙在桥教授作报告">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-05.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="蒙在桥教授作报告" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      蒙在桥教授作报告
+
+    </figcaption>
+  
+</figure>
+
+<p>李钦宾教授的报告《记忆驱动的端云自进化大模型智能体系统》由其博士生仇泽宇代讲，介绍他在端云智能体协同方向的近期研究进展。报告围绕WorkflowPage系统，讨论如何将云端执行经验组织为结构化工作流记忆，帮助端侧智能体复用经验，降低对云端的依赖和执行延迟。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="李钦宾教授作报告 博士生仇泽宇代讲">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-06.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="李钦宾教授作报告 博士生仇泽宇代讲" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      李钦宾教授作报告（博士生仇泽宇代讲）
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="探索动作迁移与高效计算">探索动作迁移与高效计算</h2>
+
+<p>马志远副教授对《面向世界模拟的可泛化动作迁移：Trace–Flow运动规划器》进行了报告和讨论。报告介绍X-Act框架，通过动作轨迹、光流运动计划与目标视频的联合建模，探索将示范视频中的动作迁移到新场景和不同执行主体，并结合数据集与机器人实验讨论方法的局限及后续研究方向。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="马志远副教授作报告">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-07.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="马志远副教授作报告" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      马志远副教授作报告
+
+    </figcaption>
+  
+</figure>
+
+<p>陈瑶教授以《现代计算系统效率的提升：基于算术运算层面的视角》为切入，介绍他在计算系统效率方面的研究进展。报告围绕低位宽操作与混合精度计算，讨论运算组织与资源共享的设计思路，以及计算效率与能效的改善。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="陈瑶教授作报告">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-08.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="陈瑶教授作报告" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      陈瑶教授作报告
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="连接科学建模与开放环境学习">连接科学建模与开放环境学习</h2>
+
+<p>黄柯柯教授围绕《人工智能赋能科学研究：分子几何建模与组合优化》介绍了两个方向的研究探索：利用几何深度学习表征分子与蛋白质三维结构，以及通过学习方法辅助整数规划和混合整数线性规划求解。报告讨论了图表示学习与科学计算结合的机会与挑战。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="黄柯柯教授作报告">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-09.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="黄柯柯教授作报告" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      黄柯柯教授作报告
+
+    </figcaption>
+  
+</figure>
+
+<p>项翔副教授以《开放环境模型持续适应与演化》为题，介绍他在开放环境学习方向的研究进展。报告围绕“何时适应、如何适应、数据缺失怎么办”，讨论未知目标与新类别检测、持续更新，以及数据、标签和计算资源受限条件下的可靠学习。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="项翔副教授作报告">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-10.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="项翔副教授作报告" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      项翔副教授作报告
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="关注可信智能-深化现场交流">关注可信智能 深化现场交流</h2>
+
+<p>张晓今助理教授的报告《面向可信人工智能的大模型安全与高效协同推理技术研究》由其硕士生庞亚浩代讲，介绍可信联邦智能相关研究。报告围绕隐私、效用与效率的权衡，大模型安全与鲁棒性保护，以及大小模型协同推理展开，并讨论联邦世界模型的后续研究方向。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="张晓今助理教授的报告 硕士生庞亚浩代讲">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-11.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="张晓今助理教授的报告 硕士生庞亚浩代讲" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      张晓今助理教授的报告（硕士生庞亚浩代讲）
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="围绕具体问题开展交流">围绕具体问题开展交流</h2>
+
+<p>报告期间，Hopcroft教授与参会师生围绕智能体经验复用、动作迁移、环境适应、计算效率与模型安全等问题交流讨论。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Hopcroft教授与参会师生交流讨论">
+    <img src="/images/posts/2026-11-22-faculty-research-seminar/photo-12.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="Hopcroft教授与参会师生交流讨论" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Hopcroft教授与参会师生交流讨论
+
+    </figcaption>
+  
+</figure>
+
+<p>本次研讨会介绍了中心教师的近期研究进展，为师生讨论研究问题、交流方法提供了机会。不同方向的报告也帮助参会师生了解彼此的工作，为后续学术交流与合作提供了基础。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[2026年11月22日上午，华中科技大学霍普克罗夫特计算科学研究中心（HCCS）学术研讨会在计算机科学与技术学院1033会议室举行。会议由中心执行主任何琨教授主持，图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与参会师生围绕科学智能、大模型智能体、世界模拟、高效计算与可信人工智能等方向，交流讨论近期的研究进展与相关问题。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2026-11-22-faculty-research-seminar/photo-04.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2026-11-22-faculty-research-seminar/photo-04.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">John E. Hopcroft教授与中心学生开展学术研讨</title><link href="https://jhl-hust.github.io/2026/11/22/hopcroft-graduate-seminars.html" rel="alternate" type="text/html" title="John E. Hopcroft教授与中心学生开展学术研讨" /><published>2026-11-22T00:00:00+00:00</published><updated>2026-11-22T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/11/22/hopcroft-graduate-seminars</id><content type="html" xml:base="https://jhl-hust.github.io/2026/11/22/hopcroft-graduate-seminars.html"><![CDATA[<!-- excerpt start -->
+<p>2026年11月18日上午和11月22日下午，华中科技大学霍普克罗夫特计算科学研究中心（HCCS）先后组织两场研究生学术交流。图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与同学们面对面交流，听取论文成果与研究进展汇报，并围绕相关问题展开讨论。研讨会由中心执行主任何琨教授主持。<!-- excerpt end --></p>
+
+<p>两场交流分别在创新研究院203和启明学院403举行，内容涉及多模态模型安全、强化学习、图文预训练、视觉语言模型幻觉、学习增强算法、图学习与高效解码。同学们结合论文和近期研究进展，介绍研究问题与方法，与Hopcroft教授交流讨论。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="11月18日上午学术交流合影">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-01.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="11月18日上午学术交流合影" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      11月18日上午学术交流合影
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="11月18日上午-分享顶会论文成果">11月18日上午 分享顶会论文成果</h2>
+
+<p>11月18日上午10时，博士生论文交流在创新研究院203举行。董锡耀、陈联民、刘汉鹏、罗智文四位同学介绍了今年发表于ACL 2026和NeurIPS 2026的论文工作，并与Hopcroft教授交流讨论。</p>
+
+<h2 id="从模型安全到强化学习">从模型安全到强化学习</h2>
+
+<h3 id="董锡耀--多模态推理中的安全问题">董锡耀  多模态推理中的安全问题</h3>
+
+<p>[ACL 2026] Mitigating Safety Context Amnesia in Multimodal Reasoning Models via Intent-Guided Safety Reasoning</p>
+
+<p>董锡耀围绕多模态推理模型中的“安全上下文遗忘”问题展开汇报，介绍通过意图引导的安全推理缓解这一问题的研究，关注模型在推理过程中保持安全约束的能力。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="董锡耀汇报多模态模型安全的研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-02.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="董锡耀汇报多模态模型安全的研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      董锡耀汇报多模态模型安全的研究进展
+
+    </figcaption>
+  
+</figure>
+
+<h3 id="陈联民--零阶强化学习中的噪声放大">陈联民  零阶强化学习中的噪声放大</h3>
+
+<p>[NeurIPS 2026] The Cost of Mismatch: Noise Amplification in Zeroth-Order Reinforcement Learning</p>
+
+<p>陈联民介绍了零阶强化学习中的失配与噪声放大问题。报告围绕失配带来的影响展开，分享对相关学习过程与噪声问题的研究思考。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="陈联民与Hopcroft教授交流零阶强化学习的研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-03.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="陈联民与Hopcroft教授交流零阶强化学习的研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      陈联民与Hopcroft教授交流零阶强化学习的研究进展
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="探索图文表征与模型可靠性">探索图文表征与模型可靠性</h2>
+
+<h3 id="刘汉鹏--图文预训练与clip后训练">刘汉鹏  图文预训练与CLIP后训练</h3>
+
+<p>[NeurIPS 2026] ITO: Multi-View Alignment and Training-Time Fusion for Image-Text Pretraining<br />
+[NeurIPS 2026] Rethinking Contrastive Loss in CLIP Post-training: A Complementary Framework with Frozen Text Encoder</p>
+
+<p>刘汉鹏介绍了两项图文学习工作：一项探索图文预训练中的多视图对齐与训练期融合；另一项重新审视CLIP后训练中的对比损失，讨论冻结文本编码器条件下的互补框架。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="刘汉鹏汇报图文预训练的研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-04.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="刘汉鹏汇报图文预训练的研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      刘汉鹏汇报图文预训练的研究进展
+
+    </figcaption>
+  
+</figure>
+
+<h3 id="罗智文--缓解视觉语言模型幻觉">罗智文  缓解视觉语言模型幻觉</h3>
+
+<p>[ACL 2026] Latent Attention Denoising: A Training-Free Energy-Based Framework for Mitigating Hallucinations in Vision-Language Models</p>
+
+<p>罗智文介绍了面向视觉语言模型幻觉问题的潜在注意力去噪框架，探讨如何在无需额外训练的条件下，借助基于能量的方法改善模型输出的可靠性。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="罗智文与Hopcroft教授讨论视觉语言模型幻觉问题">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-05.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="罗智文与Hopcroft教授讨论视觉语言模型幻觉问题" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      罗智文与Hopcroft教授讨论视觉语言模型幻觉问题
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="11月22日下午-交流近期研究进展">11月22日下午 交流近期研究进展</h2>
+
+<p>11月22日下午2时30分，中心研究生学术交流在启明学院403举行，由中心执行主任何琨教授主持，马志远副教授参加并与同学们交流互动。李思哲、李改潮、杨家锟、刘汉鹏四位同学依次汇报，选题覆盖在线算法、图学习与大模型推理。</p>
+
+<h3 id="李思哲--学习增强算法中的预测压缩">李思哲  学习增强算法中的预测压缩</h3>
+
+<p>Compressing Value Predictions for Learning-Augmented Metrical Task Systems</p>
+
+<p>李思哲以《学习增强度量任务系统的压缩值预测》（Compressing Value Predictions for Learning-Augmented Metrical Task Systems）为切入，介绍他在学习增强度量任务系统方向的研究进展，重点讨论值预测压缩与算法设计之间的联系。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="李思哲汇报学习增强度量任务系统的研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-06.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="李思哲汇报学习增强度量任务系统的研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      李思哲汇报学习增强度量任务系统的研究进展
+
+    </figcaption>
+  
+</figure>
+
+<h3 id="李改潮--标签引导的图变换器">李改潮  标签引导的图变换器</h3>
+
+<p>Label-Guided Tokenized Graph Transformer for Node Classification</p>
+
+<p>李改潮以《基于节点分类的标签引导标记化图变换器》（Label-Guided Tokenized Graph Transformer for Node Classification）为切入，介绍他在这一方向的近期研究进展。报告围绕相似度采样可能引入异类噪声节点的问题，讨论标签传播、可信类别筛选与节点序列构建等方法。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="李改潮汇报标签引导的图变换器的研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-07.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="李改潮汇报标签引导的图变换器的研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      李改潮汇报标签引导的图变换器的研究进展
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="探索图变换器与高效解码">探索图变换器与高效解码</h2>
+
+<h3 id="杨家锟--节点孤立与模态缺失下的图学习">杨家锟  节点孤立与模态缺失下的图学习</h3>
+
+<p>NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification</p>
+
+<p>杨家锟对《自教学图Transformer应对节点孤立与模态缺失》（NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification）进行了汇报讨论。针对没有邻居、部分模态缺失的冷启动测试节点，NTSFormer通过“教师—学生”结构，让掌握邻居信息的教师分支指导学生分支学习自身特征。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="杨家锟汇报自教学图Transformer的相关研究">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-08.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="杨家锟汇报自教学图Transformer的相关研究" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      杨家锟汇报自教学图Transformer的相关研究
+
+    </figcaption>
+  
+</figure>
+
+<h3 id="刘汉鹏--循环并行解码加速">刘汉鹏  循环并行解码加速</h3>
+
+<p>Feature Generator Speeds Up Looped Parallel Decoding</p>
+
+<p>刘汉鹏以《特征生成器为循环并行解码提速》（Feature Generator Speeds Up Looped Parallel Decoding）为切入，介绍他在此方向的近期进展。报告讨论引入轻量特征生成器，为尚未验证的起草token补充目标隐状态，以支持连续起草。马志远副教授建议将该思路拓展至视频生成、视觉问答等流式任务。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="刘汉鹏汇报循环并行解码加速的近期研究进展">
+    <img src="/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-09.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="刘汉鹏汇报循环并行解码加速的近期研究进展" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      刘汉鹏汇报循环并行解码加速的近期研究进展
+
+    </figcaption>
+  
+</figure>
+
+<p>两场交流集中展示了中心研究生的论文成果与近期研究进展。Hopcroft教授结合汇报内容与同学们讨论，参会同学也进一步了解了不同方向的研究问题与方法。中心通过组织论文汇报和面对面交流，为学生梳理研究思路、回应问题和寻找研究兴趣等提供了机会。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[2026年11月18日上午和11月22日下午，华中科技大学霍普克罗夫特计算科学研究中心（HCCS）先后组织两场研究生学术交流。图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与同学们面对面交流，听取论文成果与研究进展汇报，并围绕相关问题展开讨论。研讨会由中心执行主任何琨教授主持。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-01.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2026-11-22-hopcroft-graduate-seminars/photo-01.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">霍普克罗夫特计算科学研究中心开展与图灵班的座谈交流</title><link href="https://jhl-hust.github.io/2026/11/22/turing-class-discussion.html" rel="alternate" type="text/html" title="霍普克罗夫特计算科学研究中心开展与图灵班的座谈交流" /><published>2026-11-22T00:00:00+00:00</published><updated>2026-11-22T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/11/22/turing-class-discussion</id><content type="html" xml:base="https://jhl-hust.github.io/2026/11/22/turing-class-discussion.html"><![CDATA[<!-- excerpt start -->
+<p>2026年11月22日下午，华中科技大学霍普克罗夫特计算科学研究中心在启明学院403开展与图灵2501班同学的座谈交流。中心执行主任何琨教授主持，图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与同学们面对面交流，马志远副教授参加活动并与同学们交流互动。<!-- excerpt end --></p>
+
+<p>座谈围绕人工智能前沿、青年学者的方向选择和大学学习展开。前后有四位图灵班同学结合各自的思考提出问题，Hopcroft教授逐一进行了详细解答，整个交流环节持续约50分钟。中心通过组织开放提问与讨论，为同学们提供与国际顶级科学家和教育家直接交流与讨论的机会。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="何琨教授主持与图灵班同学的交流讨论">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-01.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="何琨教授主持与图灵班同学的交流讨论" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      何琨教授主持与图灵班同学的交流讨论
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="ai生成的长证明如何被人理解">AI生成的长证明如何被人理解</h2>
+
+<p>姜全明同学围绕大模型生成超长证明的现象提问：当证明规模超出人工阅读能力时，应如何应对理解与验证的难题。Hopcroft教授以四色定理的计算机辅助证明为例，讨论了机器验证与人类理解之间的关系。他提出，将模型生成的冗长证明缩短到人类能够理解的长度，是值得进一步探索的方向。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="姜全明同学就AI生成证明的审阅问题提问">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-02.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="姜全明同学就AI生成证明的审阅问题提问" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      姜全明同学就AI生成证明的审阅问题提问
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="青年学者如何规划未来研究方向">青年学者如何规划未来研究方向</h2>
+
+<p>李荃鑫同学询问人工智能的底层瓶颈，以及青年学者应如何规划未来、投入哪些研究方向。Hopcroft教授建议同学们从自己的兴趣出发：对底层理论好奇，就探索理论；对应用感兴趣，就研究应用。他结合计算机科学与深度学习的发展历程，介绍学科从编程语言、算法和数据结构延伸至农业、医学、制造业等领域合作的变化，并鼓励同学们选择自己喜欢的事情和感兴趣的方向，保持探索不同思路的耐心。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="李荃鑫同学就青年学者的未来发展提问">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-03.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="李荃鑫同学就青年学者的未来发展提问" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      李荃鑫同学就青年学者的未来发展提问
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="大学学习如何帮助学生发现兴趣">大学学习如何帮助学生发现兴趣</h2>
+
+<p>窦玉霖同学结合AI辅助学习、成绩评价与课堂参与等现象，询问人工智能时代大学教育的意义。Hopcroft教授从教学经历谈到学习评价与兴趣发现，并回顾自己在成长过程中利用课余时间探索兴趣的经历。他建议同学们留意哪些课程最能激发自己的兴趣，多与同伴交流，也尝试运动、音乐等活动，在亲身体验中了解自己喜欢什么、学会做出选择。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="窦玉霖同学就AI时代的大学教育提问">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-04.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="窦玉霖同学就AI时代的大学教育提问" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      窦玉霖同学就AI时代的大学教育提问
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="经典算法之外还有哪些研究空间">经典算法之外还有哪些研究空间</h2>
+
+<p>文彦博同学以Hopcroft–Karp二分图匹配算法为切入点，询问经典算法研究是否遇到瓶颈，以及青年学者还能开展哪些算法研究。Hopcroft教授回顾了早期算法研究在问题定义、性能比较与数学分析方面的探索，并指出今天与过去的研究环境有所不同：面对更大规模的数据和复杂任务，需要重视问题的定义与方法的评价，统计学的作用也日益重要。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="文彦博同学就算法研究的发展空间提问">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-05.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="文彦博同学就算法研究的发展空间提问" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      文彦博同学就算法研究的发展空间提问
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="让学术交流走近学生的学习与成长">让学术交流走近学生的学习与成长</h2>
+
+<p>围绕AI生成证明、研究规划、大学教育与算法研究，同学们将学科前沿问题与自身学习中的困惑带入讨论。Hopcroft教授结合科研与教学经历做出回应，让同学们从不同角度理解研究问题、个人兴趣与学科发展的关系。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="参会师生与Hopcroft教授合影留念">
+    <img src="/images/posts/2026-11-22-turing-class-discussion/photo-06.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="参会师生与Hopcroft教授合影留念" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      参会师生与Hopcroft教授合影留念
+
+    </figcaption>
+  
+</figure>
+
+<p>本次座谈是中心将学术交流融入学生培养的一次实践。通过开放提问和面对面讨论，中心为同学们提供表达思考、交流疑问的机会，帮助大家在接触前沿研究的同时，探索适合自己的学习与发展方向。座谈结束后，参会师生与Hopcroft教授合影留念。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[2026年11月22日下午，华中科技大学霍普克罗夫特计算科学研究中心在启明学院403开展与图灵2501班同学的座谈交流。中心执行主任何琨教授主持，图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与同学们面对面交流，马志远副教授参加活动并与同学们交流互动。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2026-11-22-turing-class-discussion/photo-06.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2026-11-22-turing-class-discussion/photo-06.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">HCCS 中心 5 篇论文入选 NeurIPS 2026！</title><link href="https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers.html" rel="alternate" type="text/html" title="HCCS 中心 5 篇论文入选 NeurIPS 2026！" /><published>2026-10-09T00:00:00+00:00</published><updated>2026-10-09T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers</id><content type="html" xml:base="https://jhl-hust.github.io/2026/10/09/neurips-accepted-papers.html"><![CDATA[<p>近日，人工智能领域顶级会议 NeurIPS 2026（Conference on Neural Information Processing Systems）公布录用结果，<!-- excerpt start -->华中科技大学霍普克罗夫特计算科学研究中心共有五篇论文被接收。这些工作沿着“表示学习 → 后训练对齐 → 具身感知”的脉络展开，涵盖视觉-语言预训练、CLIP 后训练、大语言模型零阶强化学习、扩散模型强化学习对齐，以及具身智能中的 3D 可供性感知。<!-- excerpt end -->下面带大家快速了解这些工作。</p>
 
 <h2 id="01ito训练时融合推理零开销的图文预训练新框架">01｜ITO：训练时融合、推理零开销的图文预训练新框架</h2>
 
@@ -651,54 +1182,4 @@ AI for Science，即计算机科学、智能科学与数学、物理、化学、
   <li>聘期内研究计划（可选）</li>
 </ul>
 
-<p>如有意向，欢迎随时联系咨询，我们诚挚期待您的加入，共同探索计算机科学与人工智能的前沿！</p>]]></content><author><name></name></author><category term="通知" /><summary type="html"><![CDATA[中心简介 | About Us]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">图灵奖得主John Hopcroft教授与学生代表座谈会顺利举行</title><link href="https://jhl-hust.github.io/2025/05/17/hopcroft-seminar.html" rel="alternate" type="text/html" title="图灵奖得主John Hopcroft教授与学生代表座谈会顺利举行" /><published>2025-05-17T00:00:00+00:00</published><updated>2025-05-17T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2025/05/17/hopcroft-seminar</id><content type="html" xml:base="https://jhl-hust.github.io/2025/05/17/hopcroft-seminar.html"><![CDATA[<!-- excerpt start -->
-<p>5月17日下午，由华中科技大学霍普克罗夫特计算科学研究中心主办的”大师面对面”师生座谈会在一号楼顺利召开。<!-- excerpt end -->图灵奖得主、康奈尔大学教授、华中科技大学名誉教授、霍普克罗夫特中心主任John Hopcroft出席活动，并与中心研究生、AI派团队成员、ACM集训队成员以及计算机学院图灵班学生代表进行了面对面的深入交流。座谈会由霍普克罗夫特中心执行主任何琨教授主持。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-05-17-hopcroft-seminar/image_1.png" alt="座谈会现场" style="max-width: 600px; width: 100%; height: auto;" />
-</div>
-
-<p>座谈会上，Hopcroft教授以”Do what you enjoy”（做你感兴趣的事情）为主题发表演讲。他结合自身的学术经历，分享了在科研道路上坚持兴趣驱动、追求内在满足的理念。他回忆到，自己最初提出的以渐近复杂度来分析算法性能的概念时，并未得到主流学界认可，甚至被认为毫无价值。然而，数年以后，这一研究方向不仅得到广泛关注，还开创了算法分析的新纪元，他也因在算法设计分析方面的开创性研究而获得了图灵奖。他鼓励同学们不要被一时的评价所左右，要坚持长期思考与热爱所驱动的探索；重大发现往往源于好奇心，而非刻意追求成果的研究，以兴趣驱动的工作非常重要。</p>
-
-<p>座谈会上，何琨教授向Hopcroft教授请教道，中国学生普遍学习任务繁重，课程与各类事务从早排到晚，对此他有何建议。Hopcroft教授表示，学生不必一味追求最高分数或顶尖排名，只需满足基本学业要求，例如拿到保研资格，即可将更多时间用于自主探索和发展个人兴趣。他指出，许多中国家长过于强调”考高分、进名校、找高薪工作”的路径，但这并不一定带来真正的幸福感。相比之下，如果一份薪资略低的工作更符合个人兴趣，长期而言，这种热情将转化为持续的投入和成长动力，反而可能在职业发展中实现超越。</p>
-
-<p>在谈到高校教师的工作压力时，Hopcroft教授也分享了自己的看法。他提到，近年来不少教师向他反映日常事务繁多、科研压力沉重。对此，他认为，高校教师的核心职责应回归教学本质，而不应过度关注项目经费或论文数量。他以自己在上海交通大学创办研究中心的经验为例，该中心在原校长的支持下获得制度试点权限，破除传统以论文与经费为导向的评价体系，转而强调教师对教学的热爱与对学术的好奇心。经过几年的发展，该中心已成为当前国内理论计算机科学排名第一的机构。说明这种以兴趣和责任驱动的机制有效激发了教师的创造力与教学质量，也成为中心发展的关键推动力。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-05-17-hopcroft-seminar/image_2.png" alt="座谈会现场" style="max-width: 600px; width: 100%; height: auto;" />
-</div>
-
-<p>在随后的学生提问环节中，学生代表们围绕学术选择、科研方法与职业发展等话题积极发问，Hopcroft教授也逐一进行了细致耐心的解答。</p>
-
-<p>当被问及如何看待人工智能的快速发展可能引发的高失业率问题时，Hopcroft教授指出，任何技术的进步都具有双重属性，关键在于如何通过健全的法律与政策体系来规避潜在的负面影响。他强调，技术革命往往伴随着社会职业结构的重塑，因此亟需建立完善的再教育与培训机制，帮助人们顺利适应新的技术环境，实现职业转型。</p>
-
-<p>针对有同学提出高校基础理论课程与工业界前沿技术之间存在脱节的问题，Hopcroft教授坦言，大学课堂中的知识确实在毕业后直接应用的比例不高。然而，高等教育的真正价值在于帮助学生建立解决问题的能力、团队协作意识以及良好的沟通技巧。他建议学生们应更加注重这些核心能力的培养，而不必一味追逐最新的技术趋势，因为这些技术往往更新迅速、生命周期有限。</p>
-
-<p>当被问及人工智能是否会从根本上改变理论计算机科学的发展方向时，Hopcroft教授明确表示否定。他认为，理论计算机科学的核心在于严密的数学逻辑推理与创新性的理论构建，这些过程目前仍无法被AI所替代。AI或许能在具体应用层面提供辅助，但无法取代人类在理论研究中的创造性思维与深层次的抽象能力。</p>
-
-<p>经过一个下午的深入交流，同学们纷纷表示受益匪浅，不仅拓宽了视野，更受到精神上的启发。他们表示将铭记John Hopcroft教授的谆谆教诲，在今后的学习与人生道路上坚持兴趣驱动，注重能力培养，勇于探索属于自己的发展方向。会后，师生们合影留念，记录下这场难忘的思想盛宴。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-05-17-hopcroft-seminar/image_3.png" alt="师生合影" style="max-width: 600px; width: 100%; height: auto;" />
-</div>
-
-<p>本次”大师面对面”座谈会不仅为同学们提供了与世界顶尖学术大师和教育家直接交流的宝贵机会，也展现了霍普克罗夫特中心在推动人才培养、营造开放学术氛围方面的积极探索。</p>
-
-<p>未来，中心将继续搭建更多高水平学术交流平台，激发青年学子的学术热情与创新潜力，助力我校计算机科学和人工智能学科的发展与繁荣。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[5月17日下午，由华中科技大学霍普克罗夫特计算科学研究中心主办的”大师面对面”师生座谈会在一号楼顺利召开。图灵奖得主、康奈尔大学教授、华中科技大学名誉教授、霍普克罗夫特中心主任John Hopcroft出席活动，并与中心研究生、AI派团队成员、ACM集训队成员以及计算机学院图灵班学生代表进行了面对面的深入交流。座谈会由霍普克罗夫特中心执行主任何琨教授主持。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-05-17-hopcroft-seminar/image_1.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-05-17-hopcroft-seminar/image_1.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">AI派本科生团队入选全校示范性学生创新团队</title><link href="https://jhl-hust.github.io/2025/04/16/ai-team-selected.html" rel="alternate" type="text/html" title="AI派本科生团队入选全校示范性学生创新团队" /><published>2025-04-16T00:00:00+00:00</published><updated>2025-04-16T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2025/04/16/ai-team-selected</id><content type="html" xml:base="https://jhl-hust.github.io/2025/04/16/ai-team-selected.html"><![CDATA[<p>4月16日，2025年华中科技大学示范性学生创新团队答辩会在启明学院亮胜楼圆满举行。经过激烈角逐和专家严格评审，由<!-- excerpt start -->中心副主任何琨教授指导的AI派团队从众多参赛队伍中脱颖而出，成功入选本年度全校22支示范性学生创新团队。<!-- excerpt end -->这也是自2018年ACM集训队以来，第二支由何琨教授指导入选的本科生团队。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-04-16-ai-team-selected/image_1.png" style="max-width: 600px; width: 100%; height: auto;" />
-</div>
-
-<p>作为一支深耕人工智能领域的创新团队，AI派在何琨教授的悉心指导下，始终致力于人工智能前沿技术的探索与实践。团队聚焦机器学习、计算机视觉、自然语言处理等核心方向，同时积极拓展智能机器人、AI交叉应用等新兴领域。通过参与Kaggle、RoboMaster等国际顶级赛事，与华为、腾讯等行业领军企业开展深度合作，团队在学术科研和工程实践方面取得了丰硕成果，在ACL（Oral）等发表多篇顶会论文，并开发了多个具有影响力的开源项目。</p>
-
-<p>此次获评示范性团队，既是对AI派团队创新能力和学术水平的充分肯定，也彰显了华中科技大学在人工智能人才培养方面的显著成效。未来，团队将继续秉持”开放协作、实践创新”的理念，为学校”双一流”建设和国家人工智能发展贡献青春力量。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[4月16日，2025年华中科技大学示范性学生创新团队答辩会在启明学院亮胜楼圆满举行。经过激烈角逐和专家严格评审，由中心副主任何琨教授指导的AI派团队从众多参赛队伍中脱颖而出，成功入选本年度全校22支示范性学生创新团队。这也是自2018年ACM集训队以来，第二支由何琨教授指导入选的本科生团队。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/cover.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">中心20级博士生郑迥之博士论文获2024年”CCF理论计算机科学博士学位论文激励计划”提名</title><link href="https://jhl-hust.github.io/2025/01/03/zheng-jiuzhi-nomination.html" rel="alternate" type="text/html" title="中心20级博士生郑迥之博士论文获2024年”CCF理论计算机科学博士学位论文激励计划”提名" /><published>2025-01-03T00:00:00+00:00</published><updated>2025-01-03T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2025/01/03/zheng-jiuzhi-nomination</id><content type="html" xml:base="https://jhl-hust.github.io/2025/01/03/zheng-jiuzhi-nomination.html"><![CDATA[<!-- excerpt start -->
-<p>近日，中心20级博士郑迥之的博士论文”最大可满足性问题的局部搜索策略与算法研究”获2024年”CCF理论计算机科学博士学位论文激励计划”提名。<!-- excerpt end -->郑迥之在博士期间发表论文20余篇，其中包括5篇一作CCF A类论文，曾获2022年SAT国际竞赛主赛道冠军，2024年MaxSAT国际竞赛非完备组冠军等成绩。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-01-03-zheng-jiuzhi-nomination/image_1.png" style="max-width: 600px; width: 100%; height: auto;" />
-</div>
-
-<p>该计划是CCF理论计算机科学专业委员会于2024年首次推出，以进一步推动理论计算机科学领域高水平创新人才培养工作，激励理论计算机领域的博士研究生潜心钻研、务实创新，表彰做出优秀成果的年轻学者。</p>
-
-<p>经形式审查、同行初评、会议终评，最终3篇论文入选2024年”CCF理论计算机科学博士学位论文激励计划”，2篇论文获得2024年”CCF理论计算机科学博士学位论文激励计划”提名。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[近日，中心20级博士郑迥之的博士论文”最大可满足性问题的局部搜索策略与算法研究”获2024年”CCF理论计算机科学博士学位论文激励计划”提名。郑迥之在博士期间发表论文20余篇，其中包括5篇一作CCF A类论文，曾获2022年SAT国际竞赛主赛道冠军，2024年MaxSAT国际竞赛非完备组冠军等成绩。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/cover.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/cover.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>如有意向，欢迎随时联系咨询，我们诚挚期待您的加入，共同探索计算机科学与人工智能的前沿！</p>]]></content><author><name></name></author><category term="通知" /><summary type="html"><![CDATA[中心简介 | About Us]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
