@@ -1,4 +1,76 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://jhl-hust.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jhl-hust.github.io/" rel="alternate" type="text/html" /><updated>2026-12-18T09:32:12+00:00</updated><id>https://jhl-hust.github.io/feed.xml</id><title type="html">华中科技大学霍普克罗夫特计算科学研究中心</title><subtitle>华中科技大学霍普克罗夫特计算科学研究中心官方网站</subtitle><entry><title type="html">霍普克罗夫特计算科学研究中心举办学术研讨会</title><link href="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html" rel="alternate" type="text/html" title="霍普克罗夫特计算科学研究中心举办学术研讨会" /><published>2026-11-22T00:00:00+00:00</published><updated>2026-11-22T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/11/22/faculty-research-seminar</id><content type="html" xml:base="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html"><![CDATA[<!-- excerpt start -->
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.3.2">Jekyll</generator><link href="https://jhl-hust.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://jhl-hust.github.io/" rel="alternate" type="text/html" /><updated>2026-12-23T06:53:07+00:00</updated><id>https://jhl-hust.github.io/feed.xml</id><title type="html">华中科技大学霍普克罗夫特计算科学研究中心</title><subtitle>华中科技大学霍普克罗夫特计算科学研究中心官方网站</subtitle><entry><title type="html">John Hopcroft教授与图灵班师生面对面交流</title><link href="https://jhl-hust.github.io/2026/12/16/hopcroft-turing-class-dialogue.html" rel="alternate" type="text/html" title="John Hopcroft教授与图灵班师生面对面交流" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/12/16/hopcroft-turing-class-dialogue</id><content type="html" xml:base="https://jhl-hust.github.io/2026/12/16/hopcroft-turing-class-dialogue.html"><![CDATA[<!-- excerpt start -->
+<p>2026年12月16日下午，华中科技大学霍普克罗夫特计算科学研究中心在计算机大楼1028扇形会议室举行“与图灵奖得主面对面”活动。图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与图灵班师生围坐交流，听取了本科生严原一的论文报告，并与同学们探讨如何选择研究方向、如何在人工智能时代学习计算机科学。<!-- excerpt end --></p>
+
+<figure class="figure">
+  <div class="figure-image">
+    <img src="/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-01.webp" alt="研讨会现场（一）" loading="lazy" />
+    <img src="/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-02.webp" alt="研讨会现场（二）" loading="lazy" />
+  </div>
+  <figcaption class="figure-caption">霍普克罗夫特计算科学研究中心研讨会现场</figcaption>
+</figure>
+
+<h2 id="图灵班同学分享本科科研经历">图灵班同学分享本科科研经历</h2>
+
+<p>不重新训练模型，只让图像生成模型中间的几层Transformer多算几遍，生成的图像会更好吗？图灵班本科生严原一从这个问题讲起，介绍了他以第一作者完成的论文Training-Free Hidden-State Refinement for Flow-Matching Image Generators。该论文目前已被AAAI 2027主技术赛道录用。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="严原一在报告中展示一年半前的合影">
+    <img src="/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-03.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="严原一在报告中展示一年半前的合影" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      严原一在报告中展示一年半前的合影
+
+    </figcaption>
+  
+</figure>
+
+<p>报告接近尾声时，严原一展示了一张摄于2025年5月17日的合影。照片旁写着Hopcroft教授当时的寄语“Do what you enjoy”，下面是严原一留给自己的问题——“我会喜欢做研究吗？”</p>
+
+<p>一年半后，严原一开始考虑下一个选题。他在会后写道，自己也会关注热门方向，“但真要花几个月、甚至几年做下去，我更想选一个哪怕暂时做不出结果，自己还是愿意接着琢磨的问题。”</p>
+
+<h2 id="图灵班同学与hopcroft教授交流学习与科研">图灵班同学与Hopcroft教授交流学习与科研</h2>
+
+<p>论文分享结束后，图灵班的其他同学也向Hopcroft教授提出了自己的困惑。人工智能技术快速发展，计算机专业的学生该如何兼顾知识的广度和深度？具体到算法学习，今天还有必要亲手编写代码来实现算法吗？</p>
+
+<p>从课堂学习谈到科研实践，同学们还关心如何判断一个研究想法是否有新意，以及随着越来越多的研究环节走向自动化，科研人员最需要具备哪些能力。Hopcroft教授就同学们的提问作了回应。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="John Hopcroft教授回答同学们的提问">
+    <img src="/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-04.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="John Hopcroft教授回答同学们的提问" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      John Hopcroft教授回答同学们的提问
+
+    </figcaption>
+  
+</figure>
+
+<p>谈到研究方向的选择，Hopcroft教授建议同学们先问问自己，是否真正享受探索这个问题的过程。一个方向受到很多人关注，并不意味着每个人都要跟着做。他还提醒同学们，做研究要始终关注自己想弄清楚的问题，避免把追求指标当成唯一目标。</p>
+
+<p>从严原一同学尝试让模型多算几遍的实验，到同学们对算法课上动手编程的追问，这场研讨会把本科生的科研实践与日常学习联系起来。通过同伴分享和师生对话，同学们共同探讨了如何从具体问题出发，在实践中找到自己愿意持续探索的方向。</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="John Hopcroft教授与参加活动的师生合影">
+    <img src="/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-05.webp" style="
+        width: auto;
+        max-height: unset;
+      " alt="John Hopcroft教授与参加活动的师生合影" loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      John Hopcroft教授与参加活动的师生合影
+
+    </figcaption>
+  
+</figure>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[2026年12月16日下午，华中科技大学霍普克罗夫特计算科学研究中心在计算机大楼1028扇形会议室举行“与图灵奖得主面对面”活动。图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与图灵班师生围坐交流，听取了本科生严原一的论文报告，并与同学们探讨如何选择研究方向、如何在人工智能时代学习计算机科学。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-05.webp" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2026-12-16-hopcroft-turing-class-dialogue/photo-05.webp" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">霍普克罗夫特计算科学研究中心举办学术研讨会</title><link href="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html" rel="alternate" type="text/html" title="霍普克罗夫特计算科学研究中心举办学术研讨会" /><published>2026-11-22T00:00:00+00:00</published><updated>2026-11-22T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2026/11/22/faculty-research-seminar</id><content type="html" xml:base="https://jhl-hust.github.io/2026/11/22/faculty-research-seminar.html"><![CDATA[<!-- excerpt start -->
 <p>2026年11月22日上午，华中科技大学霍普克罗夫特计算科学研究中心（HCCS）学术研讨会在计算机科学与技术学院1033会议室举行。会议由中心执行主任何琨教授主持，图灵奖得主、中国科学院外籍院士、中心主任John E. Hopcroft教授与参会师生围绕科学智能、大模型智能体、世界模拟、高效计算与可信人工智能等方向，交流讨论近期的研究进展与相关问题。<!-- excerpt end --></p>
 
 <figure class="figure">
@@ -1086,100 +1158,4 @@ August 2025 data-update for “Updated science-wide author databases of standard
 
 <p>“立德先于立言，育人重于授课”，这是何琨教授一以贯之的教育信念。她坚持在平等、尊重、信任中与学生建立深厚情谊。定期与学生一对一交流，关注同学们的心理健康；根据学生的作息习惯和未来规划，进行分类指导和个性化管理；定期组织团队活动，营造温暖互助的实验室氛围。此外，她积极参与社会公益，在疫情期间主动报名志愿者分发防疫物资，获得洪山区战“疫”志愿行动志愿者纪念证书。她始终用实际行动践行着“学高为师、身正为范”的要求，是学生心中最温暖的榜样力量。</p>
 
-<p>何琨教授以她严谨的治学态度，宽阔的学术视野，出色的育人实践，捧出了一颗鲜活跳动的育人初心。她用自己的实际行动生动诠释了一名高校教师对党和人民教育事业的无悔担当，堪称新时代“师德先进个人”的杰出代表。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[Outstanding Individual in 中心执行主任何琨教授获评华中科技大学2025年“师德先进个人”称号。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-09-10-teacher-ethics-award/cover.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-09-10-teacher-ethics-award/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">华中科技大学霍普克罗夫特计算科学研究中心教职招聘启事</title><link href="https://jhl-hust.github.io/2025/06/08/teacher-recruitment.html" rel="alternate" type="text/html" title="华中科技大学霍普克罗夫特计算科学研究中心教职招聘启事" /><published>2025-06-08T00:00:00+00:00</published><updated>2025-06-08T00:00:00+00:00</updated><id>https://jhl-hust.github.io/2025/06/08/teacher-recruitment</id><content type="html" xml:base="https://jhl-hust.github.io/2025/06/08/teacher-recruitment.html"><![CDATA[<h2 id="中心简介--about-us">中心简介 | About Us</h2>
-
-<div align="center">
-  <img src="/images/posts/2025-06-08-teacher-recruitment/image_1.png" style="max-width: 480px; width: 100%; height: auto;" />
-</div>
-
-<p>华中科技大学霍普克罗夫特计算科学研究中心（Hopcroft Center on Computing Science，HCCS）于2023年2月正式启动，由图灵奖得主、美国科学院/工程院和艺术与科学院院士、中国科学院外籍院士、华中科技大学名誉教授John Hopcroft担任中心主任，何琨琨教授担任中心副主任。中心致力于基础研究与教育两个层面。在研究方面，基于前期与John Hopcroft教授的紧密合作基础，立足于国家“双一流”建设精神，致力于解决计算科学领域中的基础性难题，取得有影响力的原创性理论和应用成果，广纳海内外优秀人才，建设一个年龄结构合理、整体实力顶尖、科研水准一流的国际化高水平前沿研究中心，提升华中科技大学在计算机科学理论与算法、智能科学与技术等方向的国际、国内影响力，为国家的科技进步和现代化建设提供可靠的驱动力。在教育方面，中心专注于提升计算机学科相关本科生与研究生课程和学生培养质量，培养具有坚实理论基础与实践能力的计算机青年人才。</p>
-
-<div align="center">
-  <img src="/images/posts/2025-06-08-teacher-recruitment/image_2.png" style="max-width: 480px; width: 100%; height: auto;" />
-</div>
-
-<h2 id="主要研究方向">主要研究方向</h2>
-<ol>
-  <li><strong>人工智能</strong>：<br />
-深度学习、机器学习、数据挖掘、计算机视觉、自然语言处理等。</li>
-  <li><strong>理论计算机科学</strong>：<br />
-近似算法、组合优化、博弈论等。</li>
-  <li><strong>前沿交叉研究</strong>：<br />
-AI for Science，即计算机科学、智能科学与数学、物理、化学、生物等自然科学的交叉研究。</li>
-</ol>
-
-<h2 id="招聘详情--recruitment-information">招聘详情 | Recruitment Information</h2>
-
-<h3 id="一招聘岗位">一、招聘岗位</h3>
-<p>教授、副教授、助理教授、博士后<br />
-<em>重点引进各类高层次人才，包括：</em><br />
-国家级人才项目（领军人才）、海外优青</p>
-
-<h3 id="二岗位职责">二、岗位职责</h3>
-<p>承担教学与科研工作，包括但不限于：</p>
-<ol>
-  <li>本科及研究生课程教学</li>
-  <li>开展高水平科学研究，形成有影响力的成果</li>
-  <li>指导学生，建设科研团队</li>
-  <li>申报国家及省部级科研项目</li>
-  <li>参与国内外学术合作与交流</li>
-</ol>
-
-<h3 id="三应聘条件">三、应聘条件</h3>
-<ol>
-  <li>具有博士学位。申请博士后者年龄不超过35周岁，取得博士学位不超过3年；申请助理教授者年龄一般不超过35周岁；申请副教授者年龄一般不超过40周岁；申请教授者年龄一般不超过50周岁。特别优秀者可适当放宽年龄要求。</li>
-  <li><strong>申请教授者</strong>：在国内外著名高校、科研院所、知名企业担任正教授或具有相当职称；在自然科学或工程技术领域从事研究工作，具有世界一流的研究水平，近5年在顶级会议或权威期刊上发表具有重要影响的学术论文，或获得国际、国内重要科技奖项。</li>
-  <li><strong>申请副教授者</strong>：获得国内外知名高校博士学位，并在大学或研究机构相关岗位工作2年及以上（含博士后）；在顶级会议或期刊发表有影响力成果；具备青年长江、优青、青年拔尖人才等潜力者可放宽经验要求。</li>
-  <li><strong>申请助理教授者</strong>：需具有国内外知名高校博士学位或即将获得博士学位，科研能力突出，具有教学经历者优先。</li>
-  <li><strong>申请博士后者</strong>：计算机或人工智能相关专业背景，具有较强独立研究能力和英语能力。博士期间或近三年以第一或通讯作者身份在领域内国际顶会或期刊发表高水平论文者优先。</li>
-</ol>
-
-<h4 id="人才计划特别说明"><em>人才计划特别说明</em></h4>
-<ol>
-  <li>
-    <p><strong>领军人才（国家级高层次人才）</strong><br />
-欢迎具备以下条件的全球杰出科学家申报：<br />
-1）在海外著名高校、研究机构担任副教授及以上职务，或国际知名企业任高级技术/管理职位；<br />
-2）在本领域取得公认的重要成果，具备全球学术影响力与团队引领能力；<br />
-3）尚未全职回国（来华）工作，或2024年1月1日以后回国（来华）工作；<br />
-4）引进后需辞去海外职务，且全职在校工作不低于3年。</p>
-  </li>
-  <li>
-    <p><strong>海外优青</strong><br />
-面向海外优秀青年人才，须满足以下条件：<br />
-1）1986年1月1日（含）以后出生，具有博士学位；<br />
-2）研究方向为自然科学或工程技术领域；<br />
-3）博士毕业后至2026年4月15日前，在海外从事科研或教学工作满36个月；<br />
-4）在本领域取得同行认可的重要成果，具有成为学术带头人或杰出人才的发展潜力；<br />
-5）尚未全职回国，或2025年1月1日后回国（来华）；<br />
-6）引进后需辞去海外职务，并全职在校工作不少于3年。</p>
-  </li>
-</ol>
-
-<p>我中心将全力支持申报国家各类人才项目，提供充分的学术自由、团队支持与资源保障。</p>
-
-<h3 id="四薪资待遇">四、薪资待遇</h3>
-<ul>
-  <li><strong>博士后</strong>：年薪不低于22万元，按学校重点资助博士后标准执行。</li>
-  <li><strong>教师岗位</strong>：在学校标准薪酬基础上有竞争性提升，一人一议，具体面议。</li>
-  <li><strong>人才引进支持</strong>：优先推荐申报“青年拔尖人才”“优青”“领军人才”等项目，提供优厚的启动经费和住房补贴。</li>
-  <li><strong>其他福利</strong>：按华中科技大学政策提供子女入学、入托、公费医疗或社会医疗保险、住房公积金等保障。</li>
-  <li>所有待遇及聘用条件依照学校相关文件与中心政策执行。</li>
-</ul>
-
-<h3 id="五应聘方式">五、应聘方式</h3>
-<ul>
-  <li>请将以下材料发送至邮箱：<code class="language-plaintext highlighter-rouge">hccs_hust@163.com</code> 和 <code class="language-plaintext highlighter-rouge">brooklet60@hust.edu.cn</code>。</li>
-  <li>邮件标题请注明：<strong>“HCCS教职申请_本人姓名”</strong>。</li>
-  <li>如果您有任何想要咨询的情况，都可向 <code class="language-plaintext highlighter-rouge">brooklet60@hust.edu.cn</code> 发邮件咨询。</li>
-</ul>
-
-<p><strong>申请材料包括</strong>：</p>
-<ul>
-  <li>个人简历（含教育背景、研究经历、发表成果等）</li>
-  <li>联系方式</li>
-  <li>研究与教学陈述（可选）</li>
-  <li>聘期内研究计划（可选）</li>
-</ul>
-
-<p>如有意向，欢迎随时联系咨询，我们诚挚期待您的加入，共同探索计算机科学与人工智能的前沿！</p>]]></content><author><name></name></author><category term="通知" /><summary type="html"><![CDATA[中心简介 | About Us]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-06-08-teacher-recruitment/image_1.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
+<p>何琨教授以她严谨的治学态度，宽阔的学术视野，出色的育人实践，捧出了一颗鲜活跳动的育人初心。她用自己的实际行动生动诠释了一名高校教师对党和人民教育事业的无悔担当，堪称新时代“师德先进个人”的杰出代表。</p>]]></content><author><name></name></author><category term="新闻" /><summary type="html"><![CDATA[Outstanding Individual in 中心执行主任何琨教授获评华中科技大学2025年“师德先进个人”称号。]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://jhl-hust.github.io/images/posts/2025-09-10-teacher-ethics-award/cover.png" /><media:content medium="image" url="https://jhl-hust.github.io/images/posts/2025-09-10-teacher-ethics-award/cover.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>
